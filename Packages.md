@@ -1,3 +1,5 @@
+# 主なパッケージの説明
+
 ## activity, fragment
 
 - 責務
@@ -18,6 +20,11 @@
   - 各メソッドでは、適宜ユースケースを呼び出す。ユースケースはrx.Observableを返すので、subscribeを呼び出す。
     - 非同期処理は`RxLifecycleのbindToLifecycle`を呼ぶことで、Activity/Fragmentのライフサイクルに合わせて自動的に終了するようにする。
   - 画面遷移などもこのクラスで実行する
+
+## entity
+
+- 責務
+  - データオブジェクト
 
 ## usecase
 
